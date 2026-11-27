@@ -1,48 +1,130 @@
 # Gaussian Elimination – Solving Three Equations Step by Step
 
-Starter project for an M3 Linear Algebra and Calculus internal assessment video.
+An animated educational project explaining how to solve a system of three linear equations using the **Gaussian Elimination method**.
 
-## Current setup
+This project was created for the M3 Linear Algebra and Calculus internal assessment using Python and Manim Community Edition.
 
-- Project output is configured for landscape 1920 × 1080 at 30 FPS.
-- The introduction scene uses a dark navy background, white title text, cyan, orange, and blue variable colors, and yellow highlights.
-- Python detected in this workspace: 3.14.6.
-- Manim Community Edition and FFmpeg were not installed / found when this project was checked.
-- The introduction is in `scenes/introduction.py`. The later lesson scenes have not been created.
+## Project Overview
 
-## Install on macOS
+The animation demonstrates the complete process of solving three simultaneous linear equations using Gaussian Elimination.
 
-Manim needs system libraries as well as its Python package. In Terminal, from this folder:
+The system used in this project is:
+
+\[
+x+y+z=6
+\]
+
+\[
+2x+y+3z=13
+\]
+
+\[
+x+2y+z=8
+\]
+
+The final solution is:
+
+\[
+\boxed{x=1,\quad y=2,\quad z=3}
+\]
+
+## Video Details
+
+- Resolution: 1920 × 1080 (Full HD)
+- Orientation: Landscape (16:9)
+- Frame Rate: 30 FPS
+- Animation Tool: Manim Community Edition
+- Programming Language: Python
+
+## Project Structure
+
+```text
+M3_Gaussian_Elimination/
+│
+├── assets/                  # Supporting assets
+├── narration/               # Video narration scripts
+├── scenes/                  # Manim animation scenes
+│   ├── introduction.py
+│   ├── augmented_matrix.py
+│   ├── row_operations.py
+│   ├── forward_elimination.py
+│   ├── back_substitution.py
+│   └── verification.py
+│
+├── output/
+│   └── GaussianElimination_Final.mp4
+│
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Topics Covered
+
+1. Introduction to Gaussian Elimination
+2. Representing equations using an augmented matrix
+3. Elementary row operations
+4. Forward elimination and conversion to row-echelon form
+5. Back substitution
+6. Verification of the final solution
+
+## Requirements
+
+- Python
+- Manim Community Edition
+- FFmpeg
+- LaTeX distribution for mathematical typesetting
+
+## Installation
+
+Clone the repository:
 
 ```bash
-brew install cairo pango ffmpeg
+git clone https://github.com/Ashish2106B/M3_AnimationVideo.git
+cd M3_AnimationVideo
+```
+
+Create and activate a virtual environment:
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
+
+Install the required packages:
+
+```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-For mathematical typesetting with `MathTex` in later scenes, install a LaTeX distribution such as MacTeX. Manim Community 0.19.2 and newer support Python 3.14.
-
-## Render the starter scene
-
-Activate the virtual environment first, then run:
+Install the required system dependencies on macOS if they are not already available:
 
 ```bash
-manim -pqh main.py Introduction --format mp4
+brew install cairo pango ffmpeg
 ```
 
-The project sets 1920 × 1080 and 30 FPS in `main.py`. Manim saves rendered videos under `media/videos/`; the `output/` folder is reserved for the final deliverable.
+A LaTeX distribution such as MacTeX is required for mathematical typesetting.
 
-For a faster, lower-resolution preview, use:
+## Rendering
+
+To render an individual scene, use:
 
 ```bash
-manim -pql main.py Introduction
+manim -pqh scenes/introduction.py Introduction
 ```
 
-## Project folders
+Replace the file name and scene class with the scene you want to render.
 
-- `scenes/` — one Python file per animation scene
-- `assets/` — images, diagrams, or other supporting assets
-- `narration/` — narration scripts and audio files
-- `output/` — final video exports
+## Final Video
+
+The completed animation is available at:
+
+```text
+output/GaussianElimination_Final.mp4
+```
+
+## Learning Objective
+
+The objective of this project is to make Gaussian Elimination easier to understand through step-by-step visual explanations, animated matrix transformations, and mathematical verification.
