@@ -1,0 +1,9 @@
+After forward elimination, we have converted our matrix into row echelon form. Now, we can find the values of our variables using a method called back substitution. In back substitution, we start from the bottom row and move upwards.
+
+From the third row, we get z equals three. So, we have found our first variable.
+
+Now, let's move to the second row. It gives us minus y plus z equals one. We already know that z is three. So, we substitute three in place of z. This gives us minus y plus three equals one. After simplifying, minus y equals minus two. Therefore, y equals two.
+
+Finally, let's move to the first row. It gives us x plus y plus z equals six. Substituting y equals two and z equals three, we get x plus two plus three equals six. After simplifying, we get x equals one.
+
+So, our final values are x equals one, y equals two and z equals three.

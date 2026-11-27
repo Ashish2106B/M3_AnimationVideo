@@ -1,0 +1,11 @@
+Imagine you are given three mathematical equations. Each equation contains the same three unknown variables.
+
+Our first equation is x plus y plus z equals six.
+
+The second equation is two x plus y plus three z equals thirteen.
+
+And the third equation is x plus two y plus z equals eight.
+
+Our goal is to find the values of x, y and z that satisfy all three equations at the same time.
+
+To solve this, we will use a method called Gaussian Elimination.

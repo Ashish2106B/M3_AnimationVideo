@@ -1,0 +1,9 @@
+We have three equations, and each equation contains the coefficients of x, y and z, along with a constant on the right-hand side.
+
+Instead of writing these equations repeatedly, we can represent them in a simpler form called an augmented matrix.
+
+The first column contains the coefficients of x. The second column contains the coefficients of y. The third column contains the coefficients of z. And the last column contains the constants from the right-hand side of each equation.
+
+Each row represents one original equation. So, we have converted our three equations into a single augmented matrix.
+
+Now that our matrix is ready, let's understand the operations we can perform on its rows.

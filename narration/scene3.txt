@@ -1,0 +1,11 @@
+Before solving the matrix, we need to understand the three elementary row operations.
+
+The first operation is row interchange. Here, we simply swap the positions of two rows.
+
+The second operation is multiplying a row by a non-zero number. This changes every element in that row by the same factor.
+
+The third operation is adding or subtracting a multiple of one row from another row.
+
+These operations help us simplify the matrix while keeping the same solution. Our main goal is to create zeros below the leading entries.
+
+Next, let's use these operations to simplify our matrix.

@@ -1,0 +1,11 @@
+Now that we understand the elementary row operations, let's apply them to our original matrix. First, we look at the first column. The first number is called the pivot. Here, our first pivot is one.
+
+Our goal is to make all the numbers below this pivot equal to zero. To do that, we subtract twice the first row from the second row. This gives us zero, minus one, one and one.
+
+Next, we subtract the first row from the third row. This gives us zero, one, zero and two. Now, the first column has zeros below the pivot.
+
+Next, we move to the second column. Our second pivot is minus one. We want to make the number below this pivot zero. So, we add the second row to the third row. The new third row becomes zero, zero, one and three.
+
+Now, we have zeros below all the pivot positions. This form is called row echelon form.
+
+Our forward elimination is complete. We can now move towards finding the values of our variables.

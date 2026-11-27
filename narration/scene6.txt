@@ -1,0 +1,9 @@
+We have found the values of our three variables: x equals one, y equals two and z equals three.
+
+But how do we know that these values are correct? We can check them by substituting them into our original equations. In the first equation, one plus two plus three equals six. So, the first equation is satisfied.
+
+In the second equation, two times one, plus two, plus three times three gives us thirteen. So, the second equation is also satisfied.
+
+Finally, in the third equation, one plus two times two, plus three equals eight. This equation is also satisfied.
+
+Since all three original equations are satisfied, our solution is correct. And that's how we solve a system of linear equations using Gaussian Elimination. Thank you.
